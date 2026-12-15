@@ -1,4 +1,4 @@
-FROM quay.io/fedora/fedora-minimal:46@sha256:19b99f502ba3b5ab3c37833b15402bbff29894da54ac85b7b11d7b51da61b75c
+FROM quay.io/fedora/fedora-minimal:46@sha256:71bec33dc2a40742a259bb86d36d0cd79a67905095c185131c7342ecca35d086
 #
 # empty space for easier rebasing
 #
